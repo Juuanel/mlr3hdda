@@ -1,7 +1,7 @@
 Package: mlr3hdda
 Type: Package
 Title: 'mlr3' High Dimensional Discriminant Analysis Learner
-Version: 2026.11.28
+Version: 2026.12.03
 Authors@R: c(
     person("Juanel", "WALOP",
      email="walj3890@usherbrooke.ca",
@@ -11,4 +11,4 @@ License: GPL-3
 Encoding: UTF-8
 URL: https://github.com/Juuanel/mlr3hdda
 Imports: mlr3, R6, HDclassif, paradox, mlr3misc, stats
-Suggests: testthat
+Suggests: testthat, mlr3tuning

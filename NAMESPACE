@@ -1,7 +1,7 @@
 importFrom(R6, R6Class)
 importFrom(mlr3, LearnerClassif)
 importFrom(HDclassif, hdda)
-importFrom(paradox, ps, p_fct, p_dbl, p_lgl)
+importFrom(paradox, ps, p_fct, p_dbl, p_lgl, p_int)
 importFrom(mlr3misc, invoke)
 importFrom(stats, predict)
 export(LearnerClassifHDDA)

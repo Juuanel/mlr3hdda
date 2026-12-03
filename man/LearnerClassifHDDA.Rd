@@ -12,8 +12,11 @@
     \item{d_select}{"Cattell" (default), "BIC" or "CV".}
     \item{threshold}{Strictly within 0 and 1 (default 0.2).}
     \item{scaling}{TRUE or FALSE (default).}
+    \item{com_dim}{Common intrinsic dimension (integer >= 1), only used by the
+      common dimension models ("AkjBkQkD" to "ABQD"). If not set, it is selected
+      with d_select.}
   }
-  Other arguments of hdda() (such as com_dim, cv.dim, cv.threshold, cv.vfold or noise.ctrl) are not supported by this learner, and thus always take their default values.
+  Other arguments of hdda() (such as cv.dim, cv.threshold, cv.vfold or noise.ctrl) are not supported by this learner, and thus always take their default values.
   Please refer to HDclassif::hdda for more details.
 }
 \author{Juanel WALOP}

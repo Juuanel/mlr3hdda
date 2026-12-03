@@ -19,6 +19,9 @@ LearnerClassifHDDA = R6Class("LearnerClassifHDDA",
           tags = "train"),
         scaling = p_lgl(
           default = FALSE,
+          tags = "train"),
+        com_dim = p_int(
+          lower = 1,
           tags = "train")
       )
 
