@@ -26,8 +26,8 @@ test_that("hdda learner checks hyperparameters values", {
   learner = mlr3hdda::LearnerClassifHDDA$new()
   learner$param_set$values$threshold = 0.1
   learner$param_set$values$scaling = TRUE
-  expect_error(learner$param_set$values$threshold = 1)
-  expect_error(learner$param_set$values$model = "this_is_not_a_correct_model")
+  expect_error(learner$param_set$values$threshold <- 1)
+  expect_error(learner$param_set$values$model <- "this_is_not_a_correct_model")
 })
 
 test_that("hdda learner uses com_dim with a common dimension model", {
