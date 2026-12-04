@@ -3,7 +3,8 @@
 \title{High Dimensional Discriminant Analysis Classification Learner}
 \description{
   Classification learner for mlr3 that calls HDclassif::hdda().
-
+}
+\section{Hyperparameters}{
   Hyperparameters, passed to HDclassif::hdda():
   \describe{
     \item{model}{
@@ -18,13 +19,18 @@
   }
   Other arguments of hdda() (such as cv.dim, cv.threshold, cv.vfold or noise.ctrl) are not supported by this learner, and thus always take their default values.
   Please refer to HDclassif::hdda for more details.
+}
 
-  Regularization hyperparameters:
+\section{Regularization}{
+  These are some hyperparameters that can have an influence on regularization : 
   \describe{
     \item{threshold}{Higher values select fewer dimensions. Values between 0.01 and 0.5 are worth exploring, on a log scale.}
     \item{com_dim}{Lower values give a simpler model. It must stay below the number of features. Values from 1 to 10 are a good search space, provided they stay below the number of features (common dimension models only).}
   }
-  \figure{benchmark.png}{options: width="600" alt="Test error rates of HDDA and other learners on sonar and wine (3-fold CV)"}}
+}
+\section{Benchmark}{
+  \figure{benchmark.png}{options: width="600" alt="Test error rates of HDDA and other learners on sonar and wine (3-fold CV)"}
+}
 \author{Juanel WALOP}
 \examples{
 
