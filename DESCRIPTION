@@ -11,4 +11,4 @@ License: GPL-3
 Encoding: UTF-8
 URL: https://github.com/Juuanel/mlr3hdda
 Imports: mlr3, R6, HDclassif, paradox, mlr3misc, stats
-Suggests: testthat, mlr3tuning
+Suggests: testthat, mlr3learners, mlr3tuning, kknn, glmnet, ggplot2, evaluate
